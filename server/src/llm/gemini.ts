@@ -89,7 +89,7 @@ export class GeminiProvider implements LLMProvider {
 
   constructor(apiKey: string = env.GEMINI_API_KEY, model: string = env.GEMINI_MODEL) {
     this.apiKey = apiKey.trim();
-    this.model = model.trim() || "gemini-3.8-flash";
+    this.model = model.trim() || "gemini-2.5-flash";
   }
 
   isConfigured(): boolean {
